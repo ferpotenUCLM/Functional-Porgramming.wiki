@@ -1,3 +1,4 @@
+# REPOSITORIO BASADO EN EL ESTUDIO DE : https://en.wikibooks.org/wiki/Haskell
 # Comandos GHCi
 
 :load - cargar archivos .hs
