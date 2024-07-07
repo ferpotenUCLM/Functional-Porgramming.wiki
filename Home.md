@@ -126,7 +126,7 @@ quita12 x = (x / 2) - 12
 ghci > quita12 26              
 1.0
 
-MULTIPLES PARAMETROS :
+# MULTIPLES PARAMETROS
 areaTriangle b h = (b * h) / 2
 
 Multiples parametros separados por espacios
@@ -157,7 +157,7 @@ Volumen de una pirámide:
 
 vPiramide = ( Area_de_la_base * Altura ) / 3
 
-TEST DE IVOKCION FUNCIONES 
+# TEST DE IVOKCION FUNCIONES 
 
 ejemplos:
 
@@ -166,7 +166,7 @@ vCaja 5 5 error   (vCaja 5 5) 5 correcto  (vCaja 5 5) error
 prueba = (vCaja 5 5)
 prueba 10                  correcto
 
-#VARIABLES LOCALES
+# USO DE VARIABLES LOCALES
 
 Ejemplo ejercicio formula de Heron :
 
