@@ -5,12 +5,12 @@
 :quit - salir
 :cd - cambiar de directorio
 
-#Comentarios 
+# Comentarios 
 
 Single line: -- Comentario
 Multiple line : {- Comentario -}
 
-#Variables
+# Variables
 Una variable no puede tomar dos valores ejemplo:
 
 r = 2.0
@@ -36,7 +36,7 @@ En Haskell no hay nocion de que variable se declaro primero (en este caso x o y)
 la variable "y" requiere de un valor en x , pero no importa hasta que necesites un valor numerico
 especifico. LENGUAJE TIPO VAGO (hasta que no llame a y no funciona)
 
-#Funciones
+# Funciones
 Para el ejemplo anterior obviamente no apetece que estemos cambiando las variables cada dos por tres 
 por código inmutable ejemplo :
 
@@ -94,7 +94,7 @@ quadruple x = double (double x)
 square x    = x * x
 half   x    = x / 2
 
-EJERCICIOS : 
+# EJERCICIOS : 
 
 1) Explain how GHCi evaluates quadruple 5.
 2) Define a function that subtracts 12 from half its argument.
