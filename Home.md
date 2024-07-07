@@ -99,7 +99,7 @@ half   x    = x / 2
 1) Explain how GHCi evaluates quadruple 5.
 2) Define a function that subtracts 12 from half its argument.
 
-1.
+## EJERCICIO 1:
 ghci> quadruple 5
 
 =>    { replace the left-hand side  quadruple x = ...  
@@ -119,7 +119,7 @@ ghci> quadruple 5
 =>    { apply sustitution, replace double(double x) with 20}
       quadruple 5 = 20 .
 
-2.
+## EJERCICIO 2:
 
 quita12 x = (x / 2) - 12
 
@@ -141,7 +141,7 @@ ghci> minus 10 5
 ghci> minus 5 10
 -5
 
-Ejercicios 
+# OTROS EJERCICIOS
 1)Escribe una función para calcular el volumen de una caja. 
 2)Calcular el volumen de una piramide.
 
@@ -215,7 +215,7 @@ areaTriangleHeron a b c = result           -- use Heron's formula
 en estos ejemplos se respeta la indentación si no daria un error.    
 4 espacios con where siempre.
 
-SCOPE
+# SCOPE
 En el siguiente ejemplo vemos como declarar la variable previa r a 0 
 no afecta a lo siguiente :
 
