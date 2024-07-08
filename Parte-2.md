@@ -94,6 +94,8 @@ La notación puede ser cambiada metiendo el operador entre paréntesis:
 
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/b14c51e1-bc81-4b61-b87f-d1518b9a8e22)
 
+Las cosas tangibles en Haskell son valores o funciones.
+
 ## 4 Operaciones booleanas
 
 ## 5 Guardias
