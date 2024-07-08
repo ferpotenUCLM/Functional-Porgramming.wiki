@@ -174,7 +174,9 @@ ghci > quita12 26
 1.0
 
 # MULTIPLES PARAMETROS
-areaTriangle b h = (b * h) / 2´
+
+areaTriangle b h = (b * h) / 2
+
 
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/996dd1a8-109b-4898-a845-090fd83330f2)
 
