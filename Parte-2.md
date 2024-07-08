@@ -27,6 +27,40 @@ Eso significa que la evaluación del programa reemplaza todas las ocurrencias de
 f x = x + 3
 reemplaza todas las ocurrencias de f seguido de un número (argumento de f) con ese número más tres.
 
+
+Prelude> 2 + 3 == 5 
+
+True 
+
+GHCi devuelve "True" porque 2 + 3 es igual a 5.
+
++ ¿Qué sucede si usamos una ecuación que no es verdadera?
+
+ Prelude> 7 + 3 == 5 False 
+
+Bien y coherente. 
+
+A continuación, usaremos nuestras propias funciones en estas pruebas. 
+Probemos la función f que mencionamos al principio del capítulo: 
+
+Prelude> let f x = x + 3 
+
+Prelude> f 2 == 5 
+True 
+
+Esto funciona como se esperaba porque f 2 se evalúa como 2 + 3. 
+
+También podemos comparar dos valores numéricos para ver cuál es mayor. Haskell proporciona una serie de pruebas, incluyendo: < (menor que), > (mayor que), <= (menor o igual que) y >= (mayor o igual que).
+
+Estas pruebas funcionan de manera similar a == (igual a). 
+
+Por ejemplo, podríamos usar < junto con la función de área del módulo anterior para ver si un círculo de cierto radio tendría un área menor que algún valor.
+
+Prelude> let area r = pi * r ^ 2 
+
+Prelude> area 5 < 50 False
+
+
 ## 2. Valores Booleanos
 
 Con mayúscula.
