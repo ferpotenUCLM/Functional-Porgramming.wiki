@@ -98,6 +98,32 @@ Las cosas tangibles en Haskell son valores o funciones.
 
 ## 4 Operaciones booleanas
 
+### (&&) Puerta AND and o Conjunción
+
+Prelude> (3 < 8) && (False == False)
+
+True
+
+
+Prelude> (&&) (6 <= 5) (1 == 1) 
+
+False
+
+### (||) Puerta OR o Disyunción
+
+Prelude> (2 + 2 == 5) || (2 > 0)
+
+True
+
+Prelude> (||) (18 == 17) (9 >= 11)
+
+False
+
+### not PUERTA NOT O NEGACIÓN
+
+Prelude> not (5 * 2 == 10)
+
+False
 ## 5 Guardias
 ### 5.1 dónde y guardias
 
