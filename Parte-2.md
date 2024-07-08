@@ -87,6 +87,13 @@ En general, los tipos proporcionan un gran poder porque regulan el comportamient
 
 ## 3 Operadores infijos
 
+Una prueba de igualdad como 2 == 2 es una expresión al igual que 2 + 2; se evalúa a un valor de manera muy similar.
+'==' toma dos argumentos .
+
+La notación puede ser cambiada metiendo el operador entre paréntesis:
+
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/b14c51e1-bc81-4b61-b87f-d1518b9a8e22)
+
 ## 4 Operaciones booleanas
 
 ## 5 Guardias
