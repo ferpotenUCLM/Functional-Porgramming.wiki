@@ -20,5 +20,7 @@ No podemos comparar un número con un no-número , numero con booleano que no es
 
 Los valores tienen tipos que definen lo que podemos hacer o no hacer.
 
+En general, los tipos proporcionan un gran poder porque regulan el comportamiento de los valores con reglas que tienen sentido, facilitando la escritura de programas que funcionen correctamente. Volveremos al tema de los tipos muchas veces, ya que son muy importantes para Haskell.
+
 
 
