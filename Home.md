@@ -174,7 +174,9 @@ ghci > quita12 26
 1.0
 
 # MULTIPLES PARAMETROS
-areaTriangle b h = (b * h) / 2
+areaTriangle b h = (b * h) / 2´
+
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/996dd1a8-109b-4898-a845-090fd83330f2)
 
 Multiples parametros separados por espacios
 
@@ -200,9 +202,14 @@ EXPR.MATEMÁTICA V = I x I x I o V = I ^ 3
 vcaja x y z = x * y * z
 vcubo x = x ^ 3
 
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/cdd9ba92-a7a4-4b33-9a08-542e9ae3ae39)
+
 Volumen de una pirámide:
 
 vPiramide = ( Area_de_la_base * Altura ) / 3
+
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/826a9927-01f1-4d8b-946f-706eeb274402)
+
 
 # TEST DE IVOKCION FUNCIONES 
 
