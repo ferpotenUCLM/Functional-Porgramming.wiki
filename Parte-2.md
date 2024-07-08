@@ -13,7 +13,7 @@ Contenidos
 
 + 4 Operaciones booleanas
 
-+ 5 Guardias
++ 5 Guardas
 + 5.1 dónde y guardias
 
 + 6 Notas
@@ -134,9 +134,15 @@ Tenga en cuenta que podemos escribir operadores infix incluso al definirlos. Inc
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/f4e0be48-068a-43a2-b289-2468750b5ca1)
 
 
-+Recordamos al final operadores son funciones/funcionan igual que funciones.
++ Recordamos al final operadores son funciones/funcionan igual que funciones.
 
-## 5 Guardias
+## 5 Guardas / Guards
+
+Los programas de Haskell a menudo utilizan operadores booleanos en una sintaxis conveniente y abreviada. Cuando la misma lógica se escribe en estilos alternativos, llamamos a esto azúcar sintáctico porque endulza el código desde la perspectiva humana. Comenzaremos con guardas, una característica que depende de los valores booleanos y nos permite escribir funciones simples pero poderosas.
+
+
+
+
 
 
 ### 5.1 dónde y guardias
