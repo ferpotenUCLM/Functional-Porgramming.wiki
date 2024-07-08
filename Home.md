@@ -48,6 +48,10 @@ Diseña un programa para X con estas restricciones:
 
  + Operaciones sobre estructuras de datos no destructivas significa que si por ejemplo le meto un elemento a una lista, tengo un lista con un elemento , la vieja aún no la he destruido , tendré ambas versiones de la lista.
 
+# BASE MATEMÁTICA DE HASKELL
+
+ + lambda-cálculo
+ + teoría de categorías
 
 # Comandos GHCi
 
