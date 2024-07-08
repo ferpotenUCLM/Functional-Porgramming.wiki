@@ -321,3 +321,10 @@ False
 
 Los símbolos < (menor que), > (mayor que), <= (menor o igual que) y >= (mayor o igual que) funcionan de la misma manera.
 
+Prelude> let area r = pi * r ^ 2
+
+Prelude> area 5 < 50
+
+False
+
+
