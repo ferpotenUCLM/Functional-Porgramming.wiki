@@ -1,4 +1,35 @@
 # REPOSITORIO BASADO EN EL ESTUDIO DE : https://en.wikibooks.org/wiki/Haskell
+# MOTIVACION
+
+Ou-vrier de li-ttérature po-tentielle (1960)
+
+Palabras con restricciones 
+Bolas de nieve
+Lipogramas
+Palíndromos
+Litertura en grafo
+Co-rimas
+...
+
+Se aplicó a diferentes disciplinas :
+Oulipopo policiaco
+Oumupopo música
+Oupeinpo pintura
+OUcinépo cine
+Oucuipo  cocina
+
+¿ Ouprogpo ?
+
+Diseña un programa para X con estas restricciones:
+ -No puedes usar bucles
+ -Todas las funciones tienen un solo único parámetro
+ -Cada funcion consta de una sola expresión 
+ -No hay efectos secundarios
+ -Una vez se asigna un valor a un identificador, no se puede modificar.
+ Las operaciones sobre estructuras de datos son no destructivas
+ El orden de ejecución no importa 
+ Tipado estático
+
 # Comandos GHCi
 
 :load - cargar archivos .hs
