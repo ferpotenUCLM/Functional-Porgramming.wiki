@@ -4,7 +4,7 @@ Con mayúscula.
 
 True ,False.
 
-##Introducción a tipos
+## Introducción a tipos
 
 Prelude> True == True
 
