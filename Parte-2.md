@@ -1,4 +1,33 @@
-# Booleanos
+# Valores de verdad Haskell 
+
+Valores de verdad
+
+Contenidos
+
++ 1 Igualdad y otras comparaciones
+
++ 2 Valores booleanos
++ 2.1 Introducción a los tipos
+
++ 3 Operadores infijos
+
++ 4 Operaciones booleanas
+
++ 5 Guardias
++ 5.1 dónde y guardias
+
++ 6 Notas
+
+#1 Igualdad y otras comparaciones
+En el último capítulo, usamos el signo igual para definir variables y funciones en Haskell como en el siguiente código:
+
+r = 5
+
+Eso significa que la evaluación del programa reemplaza todas las ocurrencias de r con 5 (dentro del alcance de la definición). De manera similar, la evaluación del código
+f x = x + 3
+reemplaza todas las ocurrencias de f seguido de un número (argumento de f) con ese número más tres.
+
+#2.Valores Booleanos
 
 Con mayúscula.
 
