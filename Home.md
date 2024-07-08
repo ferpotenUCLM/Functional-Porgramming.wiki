@@ -54,6 +54,8 @@ Diseña un programa para X con estas restricciones:
 
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/a9fac14d-8c5a-4629-be3a-243b6d33871c)
 
+Una función anónima es una función que no tiene nombre.
+
  + teoría de categorías
 
 # Comandos GHCi
