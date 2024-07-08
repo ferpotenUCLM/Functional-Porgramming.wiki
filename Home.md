@@ -58,19 +58,21 @@ Una función anónima es una función que no tiene nombre.
 
  + teoría de categorías
 
-# Comandos GHCi
+#PROGRAMACIÓN EN HASKELL
+
+## Comandos GHCi
 
 + :load - cargar archivos .hs
 + :reload - recargar archivos
 + :quit - salir
 + :cd - cambiar de directorio
 
-# Comentarios 
+## Comentarios 
 
 + Single line: -- Comentario
 + Multiple line : {- Comentario -}
 
-# Variables
+## Variables
 Una variable no puede tomar dos valores ejemplo:
 
 r = 2.0
@@ -96,7 +98,7 @@ En Haskell no hay nocion de que variable se declaro primero (en este caso x o y)
 la variable "y" requiere de un valor en x , pero no importa hasta que necesites un valor numerico
 especifico. LENGUAJE TIPO VAGO (hasta que no llame a y no funciona)
 
-# Funciones
+## Funciones
 Para el ejemplo anterior obviamente no apetece que estemos cambiando las variables cada dos por tres 
 por código inmutable ejemplo :
 
@@ -154,12 +156,12 @@ quadruple x = double (double x)
 square x    = x * x
 half   x    = x / 2
 
-# EJERCICIOS : 
+## EJERCICIOS : 
 
 1) Explain how GHCi evaluates quadruple 5.
 2) Define a function that subtracts 12 from half its argument.
 
-## EJERCICIO 1:
+### EJERCICIO 1:
 ghci> quadruple 5
 
 =>    { replace the left-hand side  quadruple x = ...  
@@ -179,14 +181,14 @@ ghci> quadruple 5
 =>    { apply sustitution, replace double(double x) with 20}
       quadruple 5 = 20 .
 
-## EJERCICIO 2:
+### EJERCICIO 2:
 
 quita12 x = (x / 2) - 12
 
 ghci > quita12 26              
 1.0
 
-# MULTIPLES PARAMETROS
+## MULTIPLES PARAMETROS
 
 areaTriangle b h = (b * h) / 2
 
@@ -205,7 +207,7 @@ ghci> minus 10 5
 ghci> minus 5 10
 -5
 
-# OTROS EJERCICIOS
+## OTROS EJERCICIOS
 1)Escribe una función para calcular el volumen de una caja. 
 2)Calcular el volumen de una piramide.
 
@@ -226,7 +228,7 @@ vPiramide = ( Area_de_la_base * Altura ) / 3
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/826a9927-01f1-4d8b-946f-706eeb274402)
 
 
-# TEST DE IVOKCION FUNCIONES 
+## TEST DE IVOKCION FUNCIONES 
 
 ejemplos:
 
@@ -235,7 +237,7 @@ vCaja 5 5 error   (vCaja 5 5) 5 correcto  (vCaja 5 5) error
 prueba = (vCaja 5 5)
 prueba 10                  correcto
 
-# USO DE VARIABLES LOCALES
+## USO DE VARIABLES LOCALES
 
 Ejemplo ejercicio formula de Heron :
 
@@ -286,7 +288,7 @@ areaTriangleHeron a b c = result           -- use Heron's formula
 en estos ejemplos se respeta la indentación si no daria un error.    
 4 espacios con where siempre.
 
-# SCOPE
+## SCOPE
 En el siguiente ejemplo vemos como declarar la variable previa r a 0 
 no afecta a lo siguiente :
 
@@ -296,35 +298,4 @@ Prelude> area 5
 78.53981633974483
 
 Esto es porque son rs diferentes, la variable solo sirve dentro de su resultado.
-
-# Haskell/Tablas de Verdad
-
-El símbolo igual '=' es asignación, mientras el símbolo '==' es comparación.
-
-ejemplos :
-
-Prelude> 2 + 3 == 5
-True
-
-Prelude> 7 + 3 == 5
-False
-
-+Acoredemonos de uso de let para definir funciones dentro del Prelude.
-
-Prelude> let f x = x + 3
-Prelude> f 2 == 5
-True
-
-Prelude> let f x = x + 3
-Prelude> f 2 == 4
-False
-
-Los símbolos < (menor que), > (mayor que), <= (menor o igual que) y >= (mayor o igual que) funcionan de la misma manera.
-
-Prelude> let area r = pi * r ^ 2
-
-Prelude> area 5 < 50
-
-False
-
 
