@@ -15,15 +15,15 @@ Co-rimas
 
 Se aplicó a diferentes disciplinas :
 
-Oulipopo policiaco
+Oulipopo --> policiaco
 
-Oumupopo música
+Oumupopo --> música
 
-Oupeinpo pintura
+Oupeinpo --> pintura
 
-OUcinépo cine
+OUcinépo --> cine
 
-Oucuipo  cocina
+Oucuipo  --> cocina
 
 ¿ Ouprogpo ?
 
@@ -44,6 +44,10 @@ Diseña un programa para X con estas restricciones:
  -El orden de ejecución no importa 
  
  -Tipado estático
+
+**
+ Operaciones sobre estructuras de datos no destructivas significa que si por ejemplo le meto un elemento a una lista, tengo un lista con un elemento , la vieja aún no la he destruido , tendré ambas versiones de la lista.
+**
 
 # Comandos GHCi
 
