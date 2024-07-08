@@ -2,8 +2,10 @@
 # MOTIVACION
 
 Ou-vrier de li-ttérature po-tentielle (1960)
+
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/c563d732-f34c-416f-af3f-93e77c16c0bf)
 
+https://fr.wikipedia.org/wiki/Oulipo
 
 Palabras con restricciones 
 Bolas de nieve
