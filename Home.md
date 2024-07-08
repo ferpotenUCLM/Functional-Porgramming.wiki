@@ -39,15 +39,15 @@ Diseña un programa para X con estas restricciones:
 
  -Una vez se asigna un valor a un identificador, no se puede modificar.
 
- -Las operaciones sobre estructuras de datos son no destructivas
+ -Las operaciones sobre estructuras de datos son no destructivas 
  
  -El orden de ejecución no importa 
  
  -Tipado estático
 
-**
- Operaciones sobre estructuras de datos no destructivas significa que si por ejemplo le meto un elemento a una lista, tengo un lista con un elemento , la vieja aún no la he destruido , tendré ambas versiones de la lista.
-**
+
+ + Operaciones sobre estructuras de datos no destructivas significa que si por ejemplo le meto un elemento a una lista, tengo un lista con un elemento , la vieja aún no la he destruido , tendré ambas versiones de la lista.
+
 
 # Comandos GHCi
 
