@@ -120,12 +120,12 @@ A(r) = PI * r ^ 2  ejemplo evaluacion matemática
 USO DE PARENTESIS:
 ghci> area 5 * 3   diferente de ghci> area (5 * 3) 
 
-En la primera se hace el area de 5 y el resultado se multiplica por 3 en cambio en el otro
-se hace el area de 15 .
+En la primera se hace el área de 5 y el resultado se multiplica por 3 en cambio en el otro
+se hace el área de 15 .
 
-** EN HASKELL LAS FUNCIONES TOMAN PRECEDENCIA SOBRE LOS DEMAS OPERADORES COMO + , * . **
++  EN HASKELL LAS FUNCIONES TOMAN PRECEDENCIA SOBRE LOS DEMAS OPERADORES COMO + , * . 
 
-Evaluacion de Expresiones:
+Evaluación de Expresiones:
 
 ghci> area 5
 
