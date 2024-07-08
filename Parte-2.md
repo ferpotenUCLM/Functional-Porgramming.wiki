@@ -131,7 +131,8 @@ x /= y = not (x == y)
 
 Tenga en cuenta que podemos escribir operadores infix incluso al definirlos. Incluso se pueden crear operadores completamente nuevos a partir de símbolos ASCII (lo que significa principalmente los símbolos comunes utilizados en un teclado).
 
-![image](https://github.com/ferpoenUCLM/Functional-Porgramming/assets/115221495/f6582e77-db6b-47a5-84f6-0964a39d204f)
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/f4e0be48-068a-43a2-b289-2468750b5ca1)
+
 
 +Recordamos al final operadores son funciones/funcionan igual que funciones.
 
