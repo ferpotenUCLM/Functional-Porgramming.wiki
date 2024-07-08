@@ -18,7 +18,7 @@ Contenidos
 
 + 6 Notas
 
-#1 Igualdad y otras comparaciones
+## 1. Igualdad y otras comparaciones
 En el último capítulo, usamos el signo igual para definir variables y funciones en Haskell como en el siguiente código:
 
 r = 5
@@ -27,13 +27,13 @@ Eso significa que la evaluación del programa reemplaza todas las ocurrencias de
 f x = x + 3
 reemplaza todas las ocurrencias de f seguido de un número (argumento de f) con ese número más tres.
 
-#2.Valores Booleanos
+## 2. Valores Booleanos
 
 Con mayúscula.
 
 True ,False.
 
-## Introducción a tipos
+### 2.1 Introducción a tipos
 
 Prelude> True == True
 
