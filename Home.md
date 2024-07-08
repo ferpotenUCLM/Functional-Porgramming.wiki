@@ -319,3 +319,5 @@ Prelude> let f x = x + 3
 Prelude> f 2 == 4
 False
 
+Los símbolos < (menor que), > (mayor que), <= (menor o igual que) y >= (mayor o igual que) funcionan de la misma manera.
+
