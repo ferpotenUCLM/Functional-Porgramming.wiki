@@ -296,3 +296,25 @@ Prelude> area 5
 78.53981633974483
 
 Esto es porque son rs diferentes, la variable solo sirve dentro de su resultado.
+
+# Haskell/Tablas de Verdad
+
+El símbolo igual '=' es asignación, mientras el símbolo '==' es comparación.
+
+ejemplos :
+
+Prelude> 2 + 3 == 5
+True
+
+Prelude> 7 + 3 == 5
+False
+
++Acoredemonos de uso de let para definir funciones dentro del Prelude.
+
+Prelude> let f x = x + 3
+Prelude> f 2 == 5
+True
+
+Prelude> let f x = x + 3
+Prelude> f 2 == 4
+True
