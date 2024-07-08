@@ -123,12 +123,15 @@ False
 
 Prelude> not (5 * 2 == 10)
 
-El not también se puede escribir como el símbolo (/=)
+False
+
++ El not también se puede escribir como el símbolo (/=)
 
 x /= y = not (x == y)
 
-False
+
 ## 5 Guardias
+
 ### 5.1 dónde y guardias
 
 ## 6 Notas
