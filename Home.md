@@ -234,6 +234,8 @@ La formula de Heron sirve para calcular el area de un triangulo en funcion de la
 
 A = sqrt(s*(s-a)*(s-b)*(s-c)).
 
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/5dc515f0-aaff-4fda-918a-c37b90995c7a)
+
 En este caso por ejemplo seria:
 
 heron a b c = sqrt (s * (s - a) * (s - b) * (s - c))
