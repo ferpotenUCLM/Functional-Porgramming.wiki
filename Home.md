@@ -60,7 +60,7 @@ Una función anónima es una función que no tiene nombre.
 
  + teoría de categorías
 
-#PROGRAMACIÓN EN HASKELL
+# PROGRAMACIÓN EN HASKELL
 
 ## Comandos GHCi
 
