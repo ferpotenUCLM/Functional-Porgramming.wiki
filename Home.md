@@ -317,4 +317,5 @@ True
 
 Prelude> let f x = x + 3
 Prelude> f 2 == 4
-True
+False
+
