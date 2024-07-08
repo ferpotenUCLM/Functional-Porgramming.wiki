@@ -12,10 +12,15 @@ Co-rimas
 ...
 
 Se aplicó a diferentes disciplinas :
+
 Oulipopo policiaco
+
 Oumupopo música
+
 Oupeinpo pintura
+
 OUcinépo cine
+
 Oucuipo  cocina
 
 ¿ Ouprogpo ?
