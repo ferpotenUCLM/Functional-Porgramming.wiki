@@ -51,5 +51,12 @@ Los valores tienen tipos que definen lo que podemos hacer o no hacer.
 
 En general, los tipos proporcionan un gran poder porque regulan el comportamiento de los valores con reglas que tienen sentido, facilitando la escritura de programas que funcionen correctamente. Volveremos al tema de los tipos muchas veces, ya que son muy importantes para Haskell.
 
+## 3 Operadores infijos
 
+## 4 Operaciones booleanas
+
+## 5 Guardias
+### 5.1 dónde y guardias
+
+## 6 Notas
 
