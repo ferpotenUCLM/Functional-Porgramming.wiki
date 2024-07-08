@@ -29,21 +29,21 @@ Oucuipo  --> cocina
 
 Diseña un programa para X con estas restricciones:
 
- -No puedes usar bucles
+ + No puedes usar bucles
 
- -Todas las funciones tienen un solo único parámetro
+ + Todas las funciones tienen un solo único parámetro
 
- -Cada funcion consta de una sola expresión 
+ + Cada funcion consta de una sola expresión 
 
- -No hay efectos secundarios
+ + No hay efectos secundarios
 
- -Una vez se asigna un valor a un identificador, no se puede modificar.
+ + Una vez se asigna un valor a un identificador, no se puede modificar.
 
- -Las operaciones sobre estructuras de datos son no destructivas 
+ + Las operaciones sobre estructuras de datos son no destructivas 
  
- -El orden de ejecución no importa 
+ + El orden de ejecución no importa 
  
- -Tipado estático
+ + Tipado estático
 
 
  + Operaciones sobre estructuras de datos no destructivas significa que si por ejemplo le meto un elemento a una lista, tengo un lista con un elemento , la vieja aún no la he destruido , tendré ambas versiones de la lista.
@@ -51,15 +51,15 @@ Diseña un programa para X con estas restricciones:
 
 # Comandos GHCi
 
-:load - cargar archivos .hs
-:reload - recargar archivos
-:quit - salir
-:cd - cambiar de directorio
++ :load - cargar archivos .hs
++ :reload - recargar archivos
++ :quit - salir
++ :cd - cambiar de directorio
 
 # Comentarios 
 
-Single line: -- Comentario
-Multiple line : {- Comentario -}
++ Single line: -- Comentario
++ Multiple line : {- Comentario -}
 
 # Variables
 Una variable no puede tomar dos valores ejemplo:
