@@ -140,9 +140,9 @@ Tenga en cuenta que podemos escribir operadores infix incluso al definirlos. Inc
 
 Los programas de Haskell a menudo utilizan operadores booleanos en una sintaxis conveniente y abreviada. Cuando la misma lógica se escribe en estilos alternativos, llamamos a esto azúcar sintáctico porque endulza el código desde la perspectiva humana. Comenzaremos con guardas, una característica que depende de los valores booleanos y nos permite escribir funciones simples pero poderosas.
 
++ Ejemplo implementación de la función de valor absoluto : (Valor siempre positivo)
 
-
-
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/cbe2fc93-3859-4412-86a3-ac76fb008fc2)
 
 
 ### 5.1 dónde y guardias
