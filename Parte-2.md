@@ -175,8 +175,9 @@ ejemplo:
             discriminante = b^2 - 4*a*c
 
 
+Definición Matemática :
 
-
+![as3](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/49c62ede-734a-4b00-8c6b-19426fa762ed)
 
 
 ## 6 Notas
