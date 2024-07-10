@@ -166,17 +166,17 @@ En palabras llanas sirve para control de errores también similar al default de 
 
 ejemplo:
 
-numOfRealSolutions a b c
+    numOfRealSolutions a b c
 
-    | discriminante > 0  = 2
+        | discriminante > 0  = 2
 
-    | discriminante == 0 = 1
+        | discriminante == 0 = 1
 
-    | otherwise = 0
+        | otherwise = 0
 
-        where
+            where
 
-        discriminante = b^2 - 4*a*c
+            discriminante = b^2 - 4*a*c
 
 
 
