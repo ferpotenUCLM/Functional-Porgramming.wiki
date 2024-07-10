@@ -177,7 +177,8 @@ ejemplo:
 
 Definición Matemática :
 
-![as3](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/49c62ede-734a-4b00-8c6b-19426fa762ed)
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/7a328e96-8b1d-40a1-8141-350e20db999b)
+
 
 
 ## 6 Notas
