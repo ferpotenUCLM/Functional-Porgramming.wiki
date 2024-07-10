@@ -144,6 +144,13 @@ Los programas de Haskell a menudo utilizan operadores booleanos en una sintaxis 
 
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/cbe2fc93-3859-4412-86a3-ac76fb008fc2)
 
+EN HASKELL :
+
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/53115f7d-18cf-4917-bdad-e87c7ea6a602)
+
+donde para usar:
+
+![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/f1587cfa-bfa1-46c4-ae93-aed249f4cd85)
 
 ### 5.1 dónde y guardias
 
