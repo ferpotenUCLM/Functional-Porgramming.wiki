@@ -14,7 +14,7 @@ Contenidos
 + 4 Operaciones booleanas
 
 + 5 Guardas
-+ 5.1 dónde y guardias
++ 5.1 Where y guardas
 
 + 6 Notas
 
@@ -152,7 +152,17 @@ donde para usar:
 
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/f1587cfa-bfa1-46c4-ae93-aed249f4cd85)
 
-### 5.1 dónde y guardias
+### OTHERWISE
+
+No hay magia sintáctica detrás de lo contrario. Se define junto con las variables y funciones predeterminadas de Haskell simplemente como:
+
+otherwise = True
+
+Esta definición convierte lo contrario en un guardia de captura general. Dado que la evaluación de los predicados del guardia es secuencial, el predicado de lo contrario solo se alcanzará si ninguno de los casos anteriores se evalúa como Verdadero (¡así que asegúrate de colocar siempre lo contrario como el último guardia!). En general, es una buena idea proporcionar siempre un guardia de lo contrario, porque se producirá un error de tiempo de ejecución bastante feo si ninguno de los predicados es verdadero para alguna entrada.
+
+En palabras llanas sirve para control de errores también similar al default de un switch de otros lenguajes de programación .
+
+### 5.1 WHERE y GUARDAS
 
 ## 6 Notas
 
