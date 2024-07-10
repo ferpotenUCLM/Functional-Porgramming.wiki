@@ -164,5 +164,16 @@ En palabras llanas sirve para control de errores también similar al default de 
 
 ### 5.1 WHERE y GUARDAS
 
+ejemplo:
+
+numOfRealSolutions a b c
+    | discriminante > 0  = 2
+    | discriminante == 0 = 1
+    | otherwise = 0
+        where
+        discriminante = b^2 - 4*a*c
+
+
+
 ## 6 Notas
 
