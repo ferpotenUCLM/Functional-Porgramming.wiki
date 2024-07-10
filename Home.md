@@ -251,16 +251,16 @@ A = sqrt(s*(s-a)*(s-b)*(s-c)).
 
 En este caso por ejemplo seria:
 
-heron a b c = sqrt (s * (s - a) * (s - b) * (s - c))
-    where
-    s = (a + b + c) / 2 
+    heron a b c = sqrt (s * (s - a) * (s - b) * (s - c))
+        where
+        s = (a + b + c) / 2 
 
-funciona    
+funciona.    
 
 Where sive para declarar variables locales con expresiones intermedias que hacen falta para evaluar una función .
 
-heron a b c = sqrt (s * (s - a) * (s - b) * (s - c))
-s = (a + b + c) / 2 -- a, b, and c are not defined here
+    heron a b c = sqrt (s * (s - a) * (s - b) * (s - c))
+    s = (a + b + c) / 2 -- a, b, and c are not defined here
 
 no funcionaria 
 
