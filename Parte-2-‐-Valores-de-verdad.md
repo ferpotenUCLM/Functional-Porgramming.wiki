@@ -16,7 +16,7 @@ Contenidos
 + 5 Guardas
 + 5.1 Where y guardas
 
-+ 6 Notas
+
 
 ## 1. Igualdad y otras comparaciones
 En el último capítulo, usamos el signo igual para definir variables y funciones en Haskell como en el siguiente código:
@@ -180,6 +180,4 @@ Definición Matemática :
 ![image](https://github.com/ferpotenUCLM/Functional-Porgramming/assets/115221495/7a328e96-8b1d-40a1-8141-350e20db999b)
 
 
-
-## 6 Notas
 
