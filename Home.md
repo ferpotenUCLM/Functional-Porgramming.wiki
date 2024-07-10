@@ -276,16 +276,20 @@ heron a b c = sqrt (formula)
 En este último ejemplo podemos ver como podemos declara las diferentes partes de las formulas .
 where y las definiciones locales estan indentadas 4 espacios para diferencialas de las subsecuentes.
 
-areaTriangleTrig  a b c = c * height / 2   -- use trigonometry
-    where
-    cosa   = (b ^ 2 + c ^ 2 - a ^ 2) / (2 * b * c)
-    sina   = sqrt (1 - cosa ^ 2)
-    height = b * sina
+ejemplo 1 :
 
-areaTriangleHeron a b c = result           -- use Heron's formula
-    where
-    result = sqrt (s * (s - a) * (s - b) * (s - c))
-    s      = (a + b + c) / 2
+    areaTriangleTrig  a b c = c * height / 2   -- use trigonometry
+        where
+        cosa   = (b ^ 2 + c ^ 2 - a ^ 2) / (2 * b * c)
+        sina   = sqrt (1 - cosa ^ 2)
+        height = b * sina
+
+ejemplo 2 :
+ 
+    areaTriangleHeron a b c = result           -- use Heron's formula
+        where
+        result = sqrt (s * (s - a) * (s - b) * (s - c))
+        s      = (a + b + c) / 2
 
 en estos ejemplos se respeta la indentación si no daria un error.    
 4 espacios con where siempre.
