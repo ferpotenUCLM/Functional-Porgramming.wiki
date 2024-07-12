@@ -1,2 +1,27 @@
 En programación, los tipos se utilizan para agrupar valores similares en categorías. En Haskell, el sistema de tipos es una forma eficaz de reducir el número de errores en el código.
 
+Prelude> :type True
+
+True :: Bool
+
+Prelude> :type False
+
+False :: Bool
+
+Prelude> :t (3 < 5)
+
+(3 < 5) :: Bool
+
+:type revela que los valores de verdad en Haskell son de tipo , como se ilustra anteriormente para los dos valores posibles, y , así como para una expresión de muestra que se evaluará como uno de ellos. 
+
+## Caracteres y cadenas
+
+Ahora probemos algo nuevo. Los caracteres literales se introducen entre comillas simples. Por ejemplo, esta es la letra H: :t
+
++ Ejemplo: Uso del comando :type en GHCi en un carácter literal
+
+Prelude> :t 'H'
+
+'H' :: Char
+
+
