@@ -65,4 +65,6 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/7e125400-2165-43c3-9f1d-a43e74693352)
 
+![image](https://github.com/user-attachments/assets/f79a2559-c819-4024-a458-f7f4eb31a9a3)
+
 
