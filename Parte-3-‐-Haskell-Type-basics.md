@@ -5,9 +5,6 @@ Usando :type o su abreviación :t
 
 El operador :: se traduce por "es de tipo". Por ejemplo, si calculo :type True, me dice True :: Bool, que se puede leer como True es de tipo Bool.
 
-
-
-
 Prelude> :type True
 
 True :: Bool
@@ -33,6 +30,12 @@ Prelude> :t 'H'
 'H' :: Char
 
 ![image](https://github.com/user-attachments/assets/ec82eecd-595d-4dd2-a7e6-9228ce2770e4)
+
+### Ejercicios
+1. Intente usar :type en el valor literal "H" (observe las comillas dobles). ¿Lo que sucede? ¿Por qué?
+
+
+2. Intente usar :type en el valor literal 'Hello World' (observe las comillas simples). ¿Lo que sucede? ¿Por qué?
 
 
 ##FUNCIONES
