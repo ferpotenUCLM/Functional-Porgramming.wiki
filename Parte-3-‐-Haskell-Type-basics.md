@@ -28,3 +28,7 @@ Prelude> :t 'H'
 
 ![image](https://github.com/user-attachments/assets/7e125400-2165-43c3-9f1d-a43e74693352)
 
+Usando :type o su abreviación :t
+
+El operador :: se traduce por "es de tipo". Por ejemplo, si calculo :type True, me dice True :: Bool, que se puede leer como True es de tipo Bool.
+
