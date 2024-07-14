@@ -32,6 +32,11 @@ Prelude> :t 'H'
 
 'H' :: Char
 
+![image](https://github.com/user-attachments/assets/ec82eecd-595d-4dd2-a7e6-9228ce2770e4)
+
+
+##FUNCIONES
+
 + Ejemplo: Uso en funciones 
 
 ![image](https://github.com/user-attachments/assets/7e125400-2165-43c3-9f1d-a43e74693352)
