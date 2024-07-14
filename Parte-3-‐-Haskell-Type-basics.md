@@ -24,5 +24,7 @@ Prelude> :t 'H'
 
 'H' :: Char
 
++ Ejemplo: Uso en funciones 
+
 ![image](https://github.com/user-attachments/assets/7e125400-2165-43c3-9f1d-a43e74693352)
 
