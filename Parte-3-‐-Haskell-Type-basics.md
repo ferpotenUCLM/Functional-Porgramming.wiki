@@ -67,3 +67,10 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/faf95dc5-efd0-45ad-852c-e3842a786e48)
 
++ Para convertir de Enteros a Caracteres y viceversa se usan chr y ord :
+
+
+chr :: Int  -> Char
+ord :: Char -> Int
+
+
