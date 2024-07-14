@@ -62,4 +62,7 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/f79a2559-c819-4024-a458-f7f4eb31a9a3)
 
++ Importante:  Cuando Num a => a parte izquierda es una restricción , si numerico de a entonces a.
+
+
 
