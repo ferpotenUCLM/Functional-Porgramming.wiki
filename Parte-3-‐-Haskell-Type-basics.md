@@ -65,4 +65,5 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 + Importante:  Cuando Num a => a parte izquierda es una restricción , si numerico de a entonces a.
 
 
+![image](https://github.com/user-attachments/assets/faf95dc5-efd0-45ad-852c-e3842a786e48)
 
