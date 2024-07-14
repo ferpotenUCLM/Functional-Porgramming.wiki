@@ -44,6 +44,17 @@ Prelude> :t 'H'
 
 " " - para cadenas/strings
 
+Por cierto, Haskell permite sinónimos de tipos, que funcionan de forma muy parecida a los sinónimos en los lenguajes humanos (palabras que significan lo mismo). 
+
+En Haskell, los sinónimos de tipos son nombres alternativos para tipos. Por ejemplo, String se define como sinónimo de [Char], por lo que podemos sustituir libremente uno por otro. Por lo tanto, decir:
+
+"Hola mundo" :: String
+
+También es perfectamente válido y, en muchos casos, mucho más legible. De aquí en adelante nos referiremos principalmente a los valores de texto como String , en lugar de [Char].´
+
+![image](https://github.com/user-attachments/assets/c64c8ce1-70fe-4cac-8ee9-1a600dda06c7)
+
+
 ##FUNCIONES
 
 + Ejemplo: Uso en funciones 
