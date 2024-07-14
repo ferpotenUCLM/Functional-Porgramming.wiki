@@ -38,6 +38,12 @@ Prelude> :t 'H'
 2. Intente usar :type en el valor literal 'Hello World' (observe las comillas simples). ¿Lo que sucede? ¿Por qué?
 
 
+![image](https://github.com/user-attachments/assets/4404d767-855f-4a20-8300-e98df08bce43)
+
+' ' - para caracteres
+
+" " - para cadenas/strings
+
 ##FUNCIONES
 
 + Ejemplo: Uso en funciones 
