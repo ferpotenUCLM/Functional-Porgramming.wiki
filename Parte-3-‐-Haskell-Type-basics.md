@@ -54,11 +54,6 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/c64c8ce1-70fe-4cac-8ee9-1a600dda06c7)
 
-
-![image](https://github.com/user-attachments/assets/52bf5a72-3f07-4145-a97b-93d500008447)
-
-
-
 ##FUNCIONES
 
 + Ejemplo: Uso en funciones 
