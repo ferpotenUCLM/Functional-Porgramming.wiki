@@ -71,6 +71,7 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 
 chr :: Int  -> Char
+
 ord :: Char -> Int
 
 
