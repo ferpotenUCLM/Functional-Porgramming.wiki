@@ -54,7 +54,7 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/c64c8ce1-70fe-4cac-8ee9-1a600dda06c7)
 
-##FUNCIONES
+## FUNCIONES
 
 + Ejemplo: Uso en funciones 
 
@@ -67,6 +67,7 @@ También es perfectamente válido y, en muchos casos, mucho más legible. De aqu
 
 ![image](https://github.com/user-attachments/assets/faf95dc5-efd0-45ad-852c-e3842a786e48)
 
+## PARSING INT <-> CHAR (& VICEVERSA)
 + Para convertir de Enteros a Caracteres y viceversa se usan chr y ord :
 
 
@@ -76,6 +77,9 @@ ord :: Char -> Int
 
 ![image](https://github.com/user-attachments/assets/0c6394be-0df3-4c81-b5ce-d2372fb75398)
 
+## FUNCIONES DE MÁS DE UN ARGUMENTO
+
+![image](https://github.com/user-attachments/assets/403a8f8a-9778-4c58-b026-3940b90407e2)
 
 
 
