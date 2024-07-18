@@ -74,4 +74,8 @@ chr :: Int  -> Char
 
 ord :: Char -> Int
 
+![image](https://github.com/user-attachments/assets/0c6394be-0df3-4c81-b5ce-d2372fb75398)
+
+
+
 
