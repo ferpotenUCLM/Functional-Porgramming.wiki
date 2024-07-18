@@ -96,3 +96,5 @@ Entonces:
 
 Bool -> Bool -> Bool
 
+
+xor :: Bool -> Bool -> Bool
