@@ -81,5 +81,11 @@ ord :: Char -> Int
 
 ![image](https://github.com/user-attachments/assets/403a8f8a-9778-4c58-b026-3940b90407e2)
 
+En este caso por ejemplo 2 argumentos p y q entonces Bool -> Bool
 
+Las operaciones booleanas como el uso del or o el and Bool - > num.args bools
+
+Entonces:
+
+Bool -> Bool -> Bool
 
