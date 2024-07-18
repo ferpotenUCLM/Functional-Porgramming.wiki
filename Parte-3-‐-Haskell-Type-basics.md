@@ -81,9 +81,16 @@ ord :: Char -> Int
 
 ![image](https://github.com/user-attachments/assets/403a8f8a-9778-4c58-b026-3940b90407e2)
 
-En este caso por ejemplo 2 argumentos p y q entonces Bool -> Bool
+En este caso por ejemplo 2 argumentos p y q entonces  (*1)  Bool -> Bool (recuerda currificación vista antes)
 
-Las operaciones booleanas como el uso del or o el and Bool - > num.args bools
+Las operaciones booleanas como el uso del or o el and no cambian el tipo del resultado también bool, entonces :
+ 
+num.args bools - > Bool 
+
+(*1) - > Bool
+
+Porque el resultado sigue siendo un bool.
+
 
 Entonces:
 
