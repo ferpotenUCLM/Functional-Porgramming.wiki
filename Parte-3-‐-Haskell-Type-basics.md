@@ -98,3 +98,9 @@ Bool -> Bool -> Bool
 
 
 xor :: Bool -> Bool -> Bool
+
+
+## EJERCICIOS
+
+![image](https://github.com/user-attachments/assets/982120dc-ff96-440d-b339-ec316943ad5e)
+
