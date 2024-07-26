@@ -109,4 +109,4 @@ xor :: Bool -> Bool -> Bool
 
 ![image](https://github.com/user-attachments/assets/7ca85db4-64b9-4fb3-aa28-612db53299c9)
 
-![image](https://github.com/user-attachments/assets/64d19b66-1811-4a05-adb1-69569723e03e)
+![image](https://github.com/user-attachments/assets/2c8ff065-719c-4691-84ef-8da12be90bc9)
