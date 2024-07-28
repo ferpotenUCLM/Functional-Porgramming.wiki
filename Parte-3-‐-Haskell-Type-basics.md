@@ -117,7 +117,6 @@ xor :: Bool -> Bool -> Bool
 
 + exampletype.hs
 
-
     numOfRealSolutions l m
       | l == True && m == 2  = 29
       | l == False && m == 2 = 28
