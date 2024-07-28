@@ -117,15 +117,14 @@ xor :: Bool -> Bool -> Bool
 
 
 
-ejemplo:
+Ejercicio:
 
 
-    numOfRealSolutions a b c
-        | discriminante > 0  = 2
-        | discriminante == 0 = 1
-        | otherwise = 0
-            where
-            discriminante = b^2 - 4*a*c
+    monthLength l m
+        | l == True && m == 2  = 29
+        | l == False && m == 2  = 28
+        | m `mod` 2 == 0 = 30
+        | otherwise = 31
 
 
 
