@@ -115,4 +115,11 @@ xor :: Bool -> Bool -> Bool
 
 ![image](https://github.com/user-attachments/assets/2ad4d7ad-d6e3-45c6-b64d-b2fd5c4988d0)
 
++ exampletype.hs
+   numOfRealSolutions l m
+       | l == True && m == 2  = 29
+       | l == False && m == 2 = 28
+       | m `mod` 2 == 0 = 30
+       | otherwise = 31
+
 
