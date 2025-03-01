@@ -60,4 +60,9 @@ Programa prolog para saber si un numero es natural o no:
 >  natural(1). 
 
 
->  natural(N) :- N > 1 , N2 is N-1,natural(N2).
+>  natural(N) :- N > 1 , N2 is N+ -1,natural(N2).
+
+
+En prolog nuestros programas serán predicados y nuestras preguntas consultas.
+
+
