@@ -22,6 +22,30 @@ n0,n1,n2,.....,n siendo n0 < n1 < n2 < ..... < n Para todo n que pertenece a S.
 
 Mi primer programa prolog : nos dirá si un numero es natural o no .
 Definición de numeros naturales :    https://es.wikipedia.org/wiki/N%C3%BAmero_natural
+N = 1,2,3,4,5,6, ...... (no tomamos el 0) [conjunto de números naturales]
 
+Afirmamos que el primero , el numero 1 es natural (1ra  regla de la inducción):
+natural(1).
 
+# natural(n-1) ->natural(n). Si natural de n-1 es natural entonces n también lo va a ser.
+# las variables en prolog comienzan por una mayúscula.
+ 
+En matemáticas, una variable es un símbolo que se utiliza para representar un valor desconocido, cambiante o 
+que puede variar dentro de un conjunto dado. Normalmente se representan con letras.
+Una variable en Prolog cuando se le asigna un valor , este nunca cambia hasta que termina el ámbito de variable.
+
+Después de un punto en un predicado la variable aunque escrita sea la misma en realidad será otra totalmente diferente :
+EJEMPLO :
+#Teorema 1,
+Sea X pertenece a N,X <0,... .
+#Teorema 2
+Sea X pertenece a N,N<5,... .
+Aunque en ambos X son totalmente diferentes .
+
+# Ámbito de las variables en Prolog hasta el punto "." o final de linea.
+# Una de las ventajas es que podemos centrarnos en una linea y esa linea tendrá que ser verdad ignorando las demás .
+# La Implicación lógica : a ---> b se define como "b:-a" en prolog.
+ejemplo : hace_sol -> ire_playa se escribe como ire_playa :- hace_sol.
+
+natural(N) :- natural(N-1)
  
