@@ -25,9 +25,9 @@ Definición de numeros naturales :    https://es.wikipedia.org/wiki/N%C3%BAmero_
 N = 1,2,3,4,5,6, ...... (no tomamos el 0) [conjunto de números naturales]
 
 Afirmamos que el primero , el numero 1 es natural (1ra  regla de la inducción):
-natural(1).
+>  natural(1).
 
-natural(n-1) ->natural(n). Si natural de n-1 es natural entonces n también lo va a ser.
+Si natural(n-1) -> natural(n). Si natural de n-1 es natural entonces n también lo va a ser.
 las variables en prolog comienzan por una mayúscula.
  
 En matemáticas, una variable es un símbolo que se utiliza para representar un valor desconocido, cambiante o 
@@ -47,5 +47,12 @@ Una de las ventajas es que podemos centrarnos en una linea y esa linea tendrá q
 La Implicación lógica : a ---> b se define como "b:-a" en prolog.
 ejemplo : hace_sol -> ire_playa se escribe como ire_playa :- hace_sol.
 
-natural(N) :- natural(N-1)
+El símbolo "," es la conjunción.
+
+>  natural(N) :- N > 1 , N2 is N-1,natural(N2).
+
+Para N mayores que 1 , si N2 es N-1 tenemos que natural(N2) ---> natural(N)      natural(N):-natural(N2).
+
+Guardaremos nuestros programas prolog con la extensión ".pl".
+
  
