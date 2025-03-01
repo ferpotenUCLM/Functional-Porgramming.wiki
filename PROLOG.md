@@ -3,7 +3,7 @@ Uno de los que tenemos que tener en cuenta para resolver estos problemas es el u
 
 https://es.wikipedia.org/wiki/Inducci%C3%B3n_matem%C3%A1tica#:~:text=En%20matem%C3%A1ticas%2C%20la%20inducci%C3%B3n%20es%20un%20razonamiento%20que,la%20inducci%C3%B3n%20matem%C3%A1tica%20consiste%20en%20el%20siguiente%20razonamiento%3A
 
-Principio de Inducción Matemático :
+## Principio de Inducción Matemático :
 
 Quiero demostrar si la proposición P es cierta para todos los elementos de un conjunto S.
 
