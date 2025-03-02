@@ -70,3 +70,14 @@ En prolog podemos tener predicados ya definidos , como por ejemplo : number(1).
 
 
 >  natural(N) :- number(N),N > 1 , N2 is N-1,natural(N2).
+
+RECOREDEMOS : antecedente -----> consecuente se escribe en prolog como consecuente:-antecedente.
+
+Proceso de pensamiento en prolog: natural(5) ? -> natural(4) ? -> natural(3) ? -> natural(2) ? -> natural(1).
+natural(1) es verdadero por si mismo entonces ya el resto se van haciendo verdaderos por el principio de inducción.
+
+En PROLOG tenemos una Hipótesis del mundo cerrado : Todo lo que no se defina es falso.
+
+
+
+
