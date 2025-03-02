@@ -65,3 +65,8 @@ Programa prolog para saber si un numero es natural o no:
 
 En prolog nuestros programas serán predicados y nuestras preguntas consultas.
 En prolog podemos tener predicados ya definidos , como por ejemplo : number(1).
+
+>  natural(1). 
+
+
+>  natural(N) :- number(N),N > 1 , N2 is N-1,natural(N2).
