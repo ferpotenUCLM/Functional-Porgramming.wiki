@@ -78,6 +78,9 @@ natural(1) es verdadero por si mismo entonces ya el resto se van haciendo verdad
 
 En PROLOG tenemos una Hipótesis del mundo cerrado : Todo lo que no se defina es falso.
 
+![image](https://github.com/user-attachments/assets/b02520b8-2737-4e55-908e-a3ee13fbdc63)
+![image](https://github.com/user-attachments/assets/e2a5ead3-8dd6-4b19-93cb-6032f657264f)
+
 
 
 
