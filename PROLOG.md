@@ -84,6 +84,7 @@ Las listas en prolog se definen con una cabeza y una cola :
 El primer elemento es la cabeza de una lista , el remanente será la cola de la lista.
 
 ejemplo:
+
 La lista [WATER , WIND , SNOW , CLOUD] tiene de cabeza: WATER Y cola: [WIND , SNOW , CLOUD].
 
 Las listas se pueden representar a su vez como un árbol , ejemplo :
