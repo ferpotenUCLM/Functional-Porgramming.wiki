@@ -78,6 +78,8 @@ natural(1) es verdadero por si mismo entonces ya el resto se van haciendo verdad
 
 En PROLOG tenemos una Hipótesis del mundo cerrado : Todo lo que no se defina es falso.
 
+## Listas en Prolog
+
 Las listas en prolog se definen con una cabeza y una cola :
 El primer elemento es la cabeza de una lista , el remanente será la cola de la lista.
 
@@ -91,8 +93,11 @@ Las listas se pueden representar a su vez como un árbol , ejemplo :
 En este caso podemos ver como al romper la lista la cabeza va cambiando hasta finalmente llegar a la lista vacía : 
  
 [WATER , WIND , SNOW , CLOUD] cabeza: WATER cola: [WIND , SNOW , CLOUD].
+
 [WIND , SNOW , CLOUD] cabeza: WIND cola: [SNOW , CLOUD]. 
+
 [SNOW , CLOUD] cabeza: SNOW cola: [CLOUD].
+
 [CLOUD] cabeza: CLOUD cola: [].
 
 
