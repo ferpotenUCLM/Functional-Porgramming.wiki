@@ -81,11 +81,19 @@ En PROLOG tenemos una Hipótesis del mundo cerrado : Todo lo que no se defina es
 Las listas en prolog se definen con una cabeza y una cola :
 El primer elemento es la cabeza de una lista , el remanente será la cola de la lista.
 
-ej : La lista [WATER , WIND , SNOW , CLOUD] tiene de cabeza: WATER Y cola: [WIND , SNOW , CLOUD].
+ejemplo:
+La lista [WATER , WIND , SNOW , CLOUD] tiene de cabeza: WATER Y cola: [WIND , SNOW , CLOUD].
 
-Las listas se pueden representar a su vez como un árbol , ejemplo : 
+Las listas se pueden representar a su vez como un árbol , ejemplo :
+ 
 ![image](https://github.com/user-attachments/assets/c5cc32f7-67df-44b0-86a5-d49559126000)
 
+En este caso podemos ver como al romper la lista la cabeza va cambiando hasta finalmente llegar a la lista vacía : 
+ 
+[WATER , WIND , SNOW , CLOUD] cabeza: WATER cola: [WIND , SNOW , CLOUD].
+[WIND , SNOW , CLOUD] cabeza: WIND cola: [SNOW , CLOUD]. 
+[SNOW , CLOUD] cabeza: SNOW cola: [CLOUD].
+[CLOUD] cabeza: CLOUD cola: [].
 
 
 
