@@ -115,16 +115,42 @@ Donde X es un objeto y L es una lista.
 
 El objetivo member(X,L) es verdad si ocurre X en L.
 
-ejemplos : member(b,[a,b,c]) true
+ejemplos :   
+
+ member(b,[a,b,c]) >>> true member(b,[a,[b,c]) >>> false member([b,c],[a,[b,c]]) >>> true
 
 Principio de Inducción : 
 
 P(n0) verdad para n0 entonces P(n-1) -> P(n) será verdad para los mayores de n0.
 
-member([],[])
-member(,L) :- member(,L).
+member(_,[]).
+member(X,[T|L]) :- member(X,L).
 
 
+Predicado para ver el numero de elementos de una lista predicado num_elem(Lista,Numero) :  
+
+Aplicaremos el principio de inducción : 
+
+1) P tiene que ser cierta para n0
+        P(N0)
+
+2) Para todos los elementos mayores que N0 :
+
+-Si la propiedad P es verdad para N-1 también lo será para N.
+        P(N-1) ----> P(N)
+
+Para el primero, entonces ¿Cual es nuestro P(N0)? La lista más pequeña ¿Cual es la lista más pequeña?
+
+La lista vacía [] 
+
+Para la segunda regla si num_elem(Lista, ) :- num_elem(Lista-1, ). se debe de cumplir. Existirá una relación entre las variables más que una entrada y salida. ¿Como quito uno a la lista?
+
+   num_elem([],0)
+
+Una vez definida la primera regla del principio de inducción ,en la regla 2 buscamos la relación 
+tipo P(N-1) ----> P(N) definiéndose esta mediante N2 como : 
+
+   num_elem([Cab|Resto],N2):- num_elem(Resto,N), N2 is N+1.
 
 ![image](https://github.com/user-attachments/assets/b02520b8-2737-4e55-908e-a3ee13fbdc63)
 ![image](https://github.com/user-attachments/assets/e2a5ead3-8dd6-4b19-93cb-6032f657264f)
