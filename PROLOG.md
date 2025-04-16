@@ -101,6 +101,29 @@ En este caso podemos ver como al romper la lista la cabeza va cambiando hasta fi
 
 [CLOUD] cabeza: CLOUD cola: [].
 
+[a,b,c] = [a |[b,c]] = [a,b|[c]] = [a,b,c|[]]
+
+La lista es una estructura de datos que está o vacía o consiste de dos partes : 
+
+Una cabeza o una cola . La cola es una lista en si misma .
+
+Ejemplo para comprobar si un objeto es un elemento de una lista : 
+
+member(X,L)
+
+Donde X es un objeto y L es una lista.
+
+El objetivo member(X,L) es verdad si ocurre X en L.
+
+ejemplos : member(b,[a,b,c]) true
+
+Principio de Inducción : 
+
+P(n0) verdad para n0 entonces P(n-1) -> P(n) será verdad para los mayores de n0.
+
+member([],[])
+member(,L) :- member(,L).
+
 
 
 ![image](https://github.com/user-attachments/assets/b02520b8-2737-4e55-908e-a3ee13fbdc63)
