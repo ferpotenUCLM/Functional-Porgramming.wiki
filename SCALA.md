@@ -277,8 +277,6 @@ def calcularValorAbsoluto(numero: Int): Int =
 
 ¡Impecable! Tu código es limpio, directo y 100% funcional. Has capturado a la perfección la esencia del lenguaje: sin variables auxiliares, sin `return` y usando el `if-else` como lo que es, una expresión matemática.
 
-Como no me respondiste explícitamente a las preguntas teóricas 2 y 3 del reto anterior, vamos a repasarlas rápidamente para asegurar que ese conocimiento quede blindado en tu cerebro antes de dar el siguiente paso.
-
 ---
 
 ## El Viaje del `-7` y el Secreto del Compilador
