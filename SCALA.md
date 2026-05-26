@@ -98,6 +98,75 @@ me sorprende que  no necesitemos introducir el tipo si no que pueda inferirlo.
 2. no puedo modificar el valor de val a 95 porque es inmutable                                                             
 3. el uso de if else nos permite la asignación de una forma ciertamente "dinámica" rule-based de un valor en una variable inmutable val
 ```
-1.                                                                                                                                                                                   val puntuacion: Int = 85
-val calificacion: String = Aprobado
-me sorprende que  no necesitemos introducir el tipo si no que pueda inferirlo.                             2. no puedo modificar el valor de val a 95 porque es inmutable                                                             3. el uso de if else nos permite la asignación de una forma ciertamente "dinámica" rule-based de un valor en una variable inmutable val
+
+¡Excelente! Has respondido con una precisión del 100%. Has captado perfectamente la esencia del pensamiento funcional.
+
+Antes de dar el siguiente paso, déjame celebrar y refinar dos cosas brillantes que has mencionado:
+
+1. **Sobre la Inferencia de Tipos ("que pueda inferirlo"):** Esta es una de las grandes fortalezas de Scala. A diferencia de Python o JavaScript (que averiguan el tipo *mientras el programa se ejecuta*, lo cual puede causar errores catastróficos en producción), **Scala es un lenguaje de tipado estricto y estático**. El compilador de Scala es extremadamente inteligente: analiza el lado derecho de la ecuación (`85` es un entero, `"Aprobado"` es un texto) y "deduce" el tipo *en tiempo de compilación*. Tienes la seguridad de un lenguaje síncrono y ultra-seguro como Java, pero con la limpieza visual de un lenguaje dinámico.
+2. **Sobre el `if-else` ("asignación dinámica basada en reglas"):** Definición perfecta. En el mundo funcional, en lugar de "cambiar el valor de una variable según las condiciones", **evaluamos las condiciones para producir el valor final directo**.
+
+---
+
+# Módulo 1.2: Bloques de Código como Expresiones y el Alcance (*Scope*)
+
+Ahora que dominas las expresiones simples, subamos un peldaño. ¿Qué pasa si para calcular un valor inmutable necesitamos realizar varios pasos intermedios? En la programación imperativa crearías variables temporales fuera. En Scala, usamos **Bloques de Código `{}**`.
+
+### 1. La Regla de Oro del Bloque `{}`
+
+En Scala, un bloque de código delimitado por llaves `{ ... }` **es también una expresión**. Esto significa que todo el bloque se evalúa y devuelve un único valor.
+
+> **Regla de élite:** El valor que devuelve un bloque de código es siempre **la última línea** del bloque.
+
+Mira este ejemplo:
+
+```scala
+val areaCilindro = {
+  val radio = 5.0
+  val altura = 10.0
+  val pi = 3.14159
+  
+  val areaBase = pi * radio * radio
+  val areaLateral = 2 * pi * radio * altura
+  
+  areaBase + areaLateral // <--- ¡Última línea! Esto es lo que devuelve el bloque.
+}
+
+```
+
+### 2. El Concepto de Alcance (*Scope*) o "Caja Negra"
+
+Las constantes que creas *dentro* de las llaves (`radio`, `altura`, `areaBase`, etc.) son **locales** a ese bloque. Existen solo para cumplir el propósito de calcular la última línea.
+
+Una vez que el bloque se cierra, esas variables intermedias se destruyen. Tu programa principal no se "ensucia" con nombres de variables temporales que solo usaste una vez. El bloque actúa como una **caja negra** higiénica e inmutable.
+
+---
+
+# TU SEGUNDO MICRO-RETO INTERACTIVO (Nivel 1)
+
+Vamos a entrelazar lo que aprendiste en el módulo anterior (`if-else`) con lo que acabas de aprender (`bloques de código`).
+
+Analiza detenidamente el siguiente fragmento de código:
+
+```scala
+val esClienteVIP = true
+val costeSuscripcionBase = 50
+
+val facturaFinal = if (esClienteVIP) {
+  val descuento = 15
+  val regaloBienvenida = 5
+  costeSuscripcionBase - descuento + regaloBienvenida
+} else {
+  val impuesto = 10
+  costeSuscripcionBase + impuesto
+}
+
+```
+
+**Tus preguntas a responder:**
+
+1. ¿Cuál es el valor final exacto que se guardará en la constante `facturaFinal`?
+2. Si inmediatamente debajo de ese código intentamos escribir la línea: `val miDescuento = descuento`, ¿qué crees que dirá el compilador de Scala y por qué?
+3. ¿Qué tipo de datos crees que ha inferido el compilador para la constante `facturaFinal` (¿un número entero `Int`, un texto `String`, un decimal `Double`)?
+
+**Tómate tu tiempo para digerirlo, analiza las líneas y envíame tus respuestas.**
