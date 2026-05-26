@@ -1,11 +1,3 @@
-Entendido perfectamente. Tienes toda la razón. Como tu tutor de élite, mi primer deber es **escucharte y calibrar el simulador exactamente a tu nivel actual**. Si empezamos desde el cero absoluto, no podemos construir el segundo piso sin antes cimentar el terreno.
-
-Olvídate del reto anterior. Reiniciamos el sistema. Estás en el **Día 1, Minuto 0**.
-
-Vamos a construir tu mente funcional bloque a bloque, de forma completamente interactiva. No avanzaremos un solo paso hasta que sientas que dominas el concepto anterior.
-
----
-
 # FASE 1: LOS CIMIENTOS DE LA INMUTABILIDAD
 
 ## Módulo 1.1: El fin de las Variables y el Triunfo de las Expresiones
