@@ -363,3 +363,22 @@ def obtenerSegundoElemento(miLista: List[Int]): Int = {
 2. Si invocamos tu función pasándole una lista vacía como `List()`, ¿qué crees que pasará en el ordenador y por qué? (Trata de intuir el peligro).
 
 **Escribe tu propuesta. Estamos empezando a conectar los cables de la lógica compleja.**
+
+```val lista = List(1, 2, 3)
+def obtenerSegundoElemento(miLista: List[Int]): Int = {
+
+miLista.tail
+val cabeza = miLista.head
+cabeza
+}
+obtenerSegundoElemento(lista) 2. si pasamos una lista vacía posiblemente no podremos separar la colo o la  cabeza porque básicamente no hay nada . procedo a probarlo : scala> val lista1 = List()
+val lista1: List[Nothing] = List()
+                                                                                           
+scala> obtenerSegundoElemento(lista1)
+java.lang.UnsupportedOperationException: tail of empty list
+  at scala.collection.immutable.Nil$.tail(List.scala:665)
+  at scala.collection.immutable.Nil$.tail(List.scala:662)
+  at rs$line$1$.obtenerSegundoElemento(rs$line$1:4)
+  ... 32 elided
+ exactamente
+```
