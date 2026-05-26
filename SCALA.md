@@ -171,7 +171,7 @@ val facturaFinal = if (esClienteVIP) {
 
 **Tómate tu tiempo para digerirlo, analiza las líneas y envíame tus respuestas.**
                                                                                  
-1.                                                                                                                                                          val esClienteVIP: Boolean = true
+```1.                                                                                                                                                          val esClienteVIP: Boolean = true
 val costeSuscripcionBase: Int = 50
 val facturaFinal: Int = 40                                                                                                                                                   2. error porque fuera de los "{" , "}"  no existe descuento :                   
     scala> val esClienteVIP = true
@@ -188,7 +188,7 @@ val facturaFinal: Int = 40                                                      
 -- Error: ----------------------------------------------------------------------
 11 |} val miDescuento = descuento
    |  ^^^
-   |  end of statement expected but 'val' found                                                                                              3. Se infieren a Int porque no hay decimales si hubiera decimales e hubiera inferido el tipo double o si texto el String el compilador es lo suficientemente listo para saber eso.
+   |  end of statement expected but 'val' found                                                                                              3. Se infieren a Int porque no hay decimales si hubiera decimales e hubiera inferido el tipo double o si texto el String el compilador es lo suficientemente listo para saber eso.```
 
 
 ¡Espectacular! Me quito el sombrero. No solo has clavado los tres puntos con precisión quirúrgica, sino que además **has ido directo a probarlo en un entorno real de Scala** (REPL o Worksheet) para ver cómo ruge el compilador. Ese es el instinto de un ingeniero de élite.
