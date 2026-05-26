@@ -91,9 +91,10 @@ val calificacion = if (puntuacion >= 90) {
 3. Explicado con tus propias palabras: ¿Por qué este enfoque de usar `if-else` como expresiones nos ayuda a evitar el uso de variables mutables (`var`)?
 
 **Tómate tu tiempo. Respóndeme a estas tres preguntas y, en base a tu respuesta, daremos el siguiente paso de la Fase 1.**                                        
-
+```
 1.                                                                                                                                                                                   val puntuacion: Int = 85
 val calificacion: String = Aprobado
 me sorprende que  no necesitemos introducir el tipo si no que pueda inferirlo.                             
 2. no puedo modificar el valor de val a 95 porque es inmutable                                                             
 3. el uso de if else nos permite la asignación de una forma ciertamente "dinámica" rule-based de un valor en una variable inmutable val
+```
