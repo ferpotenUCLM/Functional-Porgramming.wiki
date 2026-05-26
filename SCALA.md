@@ -494,3 +494,28 @@ def obtenerSegundoSeguro(miLista: List[Int]): Int = {
 3. Dime qué valores te devuelve para cada uno y si logramos evitar que el programa se rompa (sin excepciones).
 
 **Poco a poco estamos tocando la sintaxis real que verás en el 90% de los exámenes. ¡A por ello!**
+```scala
+def obtenerSegundoSeguro(miLista: List[Int]): Int = {
+  miLista match {
+    // Caso 1: La lista está vacía (Nil) -> no hay segundo elemento.
+    case Nil => -1
+    
+    // Caso 2: La lista tiene exactamente un elemento (ej: List(5), que es 5 :: Nil) -> tampoco hay segundo.
+    case cabeza :: Nil => -1
+    
+    // Caso 3: La lista tiene una cabeza, luego un segundo elemento, y luego el resto de la cola.
+    // Pista: Puedes anidar patrones como: cabeza :: segundoElemento :: resto
+    case cabeza :: segundo :: resto =>  
+    print(s"La cabeza es $cabeza , segundo es $segundo y la cola contiene $resto")
+    segundo
+  }
+}
+```
+```scala> val lista = List(1, 2, 3)
+val lista: List[Int] = List(1, 2, 3)
+                                                                                         
+scala> obtenerSegundoSeguro(lista)
+La cabeza es 1 , segundo es 2 y la cola contiene List(3)val res0: Int = 2
+ ``` 
+
+
