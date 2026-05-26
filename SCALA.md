@@ -169,4 +169,22 @@ val facturaFinal = if (esClienteVIP) {
 2. Si inmediatamente debajo de ese código intentamos escribir la línea: `val miDescuento = descuento`, ¿qué crees que dirá el compilador de Scala y por qué?
 3. ¿Qué tipo de datos crees que ha inferido el compilador para la constante `facturaFinal` (¿un número entero `Int`, un texto `String`, un decimal `Double`)?
 
-**Tómate tu tiempo para digerirlo, analiza las líneas y envíame tus respuestas.**
+**Tómate tu tiempo para digerirlo, analiza las líneas y envíame tus respuestas.**                                                                                 ''' 1.                                                                                                                                                          val esClienteVIP: Boolean = true
+val costeSuscripcionBase: Int = 50
+val facturaFinal: Int = 40                                                                                                                                                   2. error porque fuera de los "{" , "}"  no existe descuento :                   
+    scala> val esClienteVIP = true
+     | val costeSuscripcionBase = 50
+     | 
+     | val facturaFinal = if (esClienteVIP) {
+     |   val descuento = 15
+     |   val regaloBienvenida = 5
+     |   costeSuscripcionBase - descuento + regaloBienvenida
+     | } else {
+     |   val impuesto = 10
+     |   costeSuscripcionBase + impuesto
+     | } val miDescuento = descuento
+-- Error: ----------------------------------------------------------------------
+11 |} val miDescuento = descuento
+   |  ^^^
+   |  end of statement expected but 'val' found                                                                                              3. Se infieren a Int porque no hay decimales si hubiera decimales e hubiera inferido el tipo double o si texto el String el compilador es lo suficientemente listo para saber eso.
+                                                   '''
