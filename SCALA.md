@@ -371,6 +371,13 @@ miLista.tail
 val cabeza = miLista.head
 cabeza
 }
+
+val lista: List[Int] = List(1, 2, 3)
+def obtenerSegundoElemento(miLista: List[Int]): Int
+val res0: Int = 1
+
+¿ QUE HA PASADO ?
+                           
 obtenerSegundoElemento(lista) 2. si pasamos una lista vacía posiblemente no podremos separar la colo o la  cabeza porque básicamente no hay nada . procedo a probarlo : scala> val lista1 = List()
 val lista1: List[Nothing] = List()
                                                                                            
@@ -382,3 +389,20 @@ java.lang.UnsupportedOperationException: tail of empty list
   ... 32 elided
  exactamente
 ```
+val lista = List(1, 2, 3)
+def obtenerSegundoElemento(miLista: List[Int]): Int = {
+
+miLista.tail
+val cabeza = miLista.head
+cabeza
+}
+obtenerSegundoElemento(lista) 2. si pasamos una lista vacía posiblemente no podremos separar la colo o la  cabeza porque básicamente no hay nada . procedo a probarlo : scala> val lista1 = List()
+val lista1: List[Nothing] = List()
+                                                                                           
+scala> obtenerSegundoElemento(lista1)
+java.lang.UnsupportedOperationException: tail of empty list
+  at scala.collection.immutable.Nil$.tail(List.scala:665)
+  at scala.collection.immutable.Nil$.tail(List.scala:662)
+  at rs$line$1$.obtenerSegundoElemento(rs$line$1:4)
+  ... 32 elided
+ exactamente
