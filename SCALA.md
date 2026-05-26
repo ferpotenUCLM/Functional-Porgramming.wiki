@@ -194,13 +194,6 @@ val facturaFinal: Int = 40                                                      
 ```
 
 
-
-
-
-
-
-¡Espectacular! Me quito el sombrero. No solo has clavado los tres puntos con precisión quirúrgica, sino que además **has ido directo a probarlo en un entorno real de Scala** (REPL o Worksheet) para ver cómo ruge el compilador. Ese es el instinto de un ingeniero de élite.
-
 Analicemos brevemente un detalle técnico crucial de tu prueba:
 Cuando viste el error `end of statement expected but 'val' found`, se debe a que pusiste `val miDescuento` en la misma línea justo al cerrar la llave (`} val miDescuento`). Si lo hubieras puesto en la línea de abajo, el compilador te habría dado el error de alcance puro: `not found: value descuento`. Pero la conclusión a la que has llegado es 100% correcta: **lo que pasa dentro de las llaves, se queda dentro de las llaves**.
 
@@ -274,4 +267,101 @@ def calcularValorAbsoluto(numero: Int): Int = {
 2. Si ejecutamos `calcularValorAbsoluto(-7)`, cuéntame el viaje que hace el número dentro de tu función y cuál es el resultado final.
 3. ¿Por qué crees que el compilador nos obliga a poner obligatoriamente el tipo en el parámetro de entrada `(numero: Int)` pero en cambio dentro del cuerpo de la función puede inferir los tipos de las operaciones?
 
-**Escribe tu propuesta de código y tus respuestas. ¡Sigues al mando!**
+
+```scala
+def calcularValorAbsoluto(numero: Int): Int =
+  if (numero < 0) -numero else numero
+
+```
+
+
+¡Impecable! Tu código es limpio, directo y 100% funcional. Has capturado a la perfección la esencia del lenguaje: sin variables auxiliares, sin `return` y usando el `if-else` como lo que es, una expresión matemática.
+
+Como no me respondiste explícitamente a las preguntas teóricas 2 y 3 del reto anterior, vamos a repasarlas rápidamente para asegurar que ese conocimiento quede blindado en tu cerebro antes de dar el siguiente paso.
+
+---
+
+## El Viaje del `-7` y el Secreto del Compilador
+
+### 1. El viaje del `-7`
+
+Cuando ejecutas `calcularValorAbsoluto(-7)`, ocurre lo siguiente:
+
+1. El valor `-7` se introduce en la "caja" llamada `numero`.
+2. Se evalúa la condición del `if`: ¿Es `-7 < 0`? **Sí (True)**.
+3. Al ser verdadero, el flujo se va directo a la primera rama: `-numero`.
+4. El compilador calcula `-(-7)`, lo cual por aritmética básica se transforma en `7`.
+5. Como es la última (y única) línea evaluada, la función "escupe" un `7` hacia afuera.
+
+### 2. ¿Por qué las entradas llevan tipo obligatorio y el cuerpo no?
+
+Este es un principio de diseño de lenguajes de programación clave (y te servirá mucho para cuando veas la teoría de Compiladores):
+
+* **La Firma es el Contrato (Frontera):** Scala exige que definas el tipo en `(numero: Int)` porque ese parámetro es la frontera con el mundo exterior. El compilador necesita proteger la función. Si alguien intenta pasarle un texto (`"hola"`), el compilador frena el programa *antes* de que entre a la función.
+* **El Cuerpo es Territorio Seguro (Interior):** Una vez que el compilador sabe con 100% de certeza que `numero` es un `Int`, ya no necesita que le ayudes dentro de las llaves `{}`. Sabe que si a un `Int` le restas algo, o lo comparas con `0`, el resultado seguirá siendo un `Int` o un `Boolean`. Va deduciendo los tipos en cadena automáticamente.
+
+---
+
+## Módulo 1.4: Introducción a las Colecciones Inmutables — La `List`
+
+Ya sabemos procesar datos individuales (enteros, booleanos). Pero los exámenes de la universidad no van de procesar un solo número; van de procesar **grandes volúmenes de datos**. Para ello, la estructura reina en la programación funcional es la **`List` (Lista)**.
+
+### 1. La Intuición: Una Cadena de Eslabones Inmutables
+
+Olvídate de los *Arrays* tradicionales de Java o C. Un Array es un bloque de memoria donde puedes cambiar los elementos de dentro.
+
+Una `List` en Scala es una **lista enlazada inmutable**. Imagínala como una cadena de eslabones donde cada eslabón conoce su valor y apunta al siguiente.
+
+Si creamos una lista:
+
+```scala
+val enteros = List(10, 20, 30)
+
+```
+
+Esta lista jamás podrá cambiar. No existe un `enteros.add(40)` ni un `enteros[0] = 99`. Es sagrada.
+
+### 2. Operaciones Básicas de Supervivencia con Listas
+
+Para empezar a jugar con ellas, necesitas conocer sus tres propiedades fundamentales:
+
+* **`.head` (Cabeza):** Te da el **primer** elemento de la lista.
+* **`.tail` (Cola):** Te da **una nueva lista** con todo lo demás, excluyendo el primer elemento.
+* **`.isEmpty` (¿Está vacía?):** Te devuelve `true` si la lista no tiene elementos, o `false` si tiene algo.
+
+Mira este ejemplo con atención:
+
+```scala
+val lista = List(1, 2, 3)
+
+val cabeza = lista.head  // Devuelve el número: 1
+val cola   = lista.tail  // Devuelve una NUEVA lista: List(2, 3)
+
+```
+
+> **Aviso de élite:** Nota que `lista.tail` **no ha modificado** la lista original. `lista` sigue valiendo `List(1, 2, 3)`. Lo que ha hecho es crearte una vista/referencia nueva a partir del segundo elemento. ¡Inmutabilidad pura!
+
+---
+
+# TU CUARTO MICRO-RETO INTERACTIVO (Nivel 2)
+
+Vamos a combinar todo lo que has aprendido hoy: `val`, `if-else` como expresiones, `bloques de código {}`, `funciones` y las propiedades de las `List` (`head` y `tail`).
+
+Quiero que diseñes una función llamada `obtenerSegundoElemento`. Esta función va a recibir una lista de números enteros y debe devolver el segundo elemento de esa lista.
+
+**Aquí tienes la plantilla para rellenar:**
+
+```scala
+def obtenerSegundoElemento(miLista: List[Int]): Int = {
+  // Tu magia va aquí. 
+  // Pista: Usa .tail para descartar el primero, y luego extrae la cabeza de lo que quede.
+  ???
+
+```
+
+**Tus tareas y preguntas:**
+
+1. Completa el código de la función (reemplaza los `???`). Intenta que sea una sola línea limpia.
+2. Si invocamos tu función pasándole una lista vacía como `List()`, ¿qué crees que pasará en el ordenador y por qué? (Trata de intuir el peligro).
+
+**Escribe tu propuesta. Estamos empezando a conectar los cables de la lógica compleja.**
