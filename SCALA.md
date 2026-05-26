@@ -98,3 +98,6 @@ me sorprende que  no necesitemos introducir el tipo si no que pueda inferirlo.
 2. no puedo modificar el valor de val a 95 porque es inmutable                                                             
 3. el uso de if else nos permite la asignación de una forma ciertamente "dinámica" rule-based de un valor en una variable inmutable val
 ```
+1.                                                                                                                                                                                   val puntuacion: Int = 85
+val calificacion: String = Aprobado
+me sorprende que  no necesitemos introducir el tipo si no que pueda inferirlo.                             2. no puedo modificar el valor de val a 95 porque es inmutable                                                             3. el uso de if else nos permite la asignación de una forma ciertamente "dinámica" rule-based de un valor en una variable inmutable val
