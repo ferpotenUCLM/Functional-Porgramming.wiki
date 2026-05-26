@@ -188,7 +188,10 @@ val facturaFinal: Int = 40                                                      
 -- Error: ----------------------------------------------------------------------
 11 |} val miDescuento = descuento
    |  ^^^
-   |  end of statement expected but 'val' found                                                                                              3. Se infieren a Int porque no hay decimales si hubiera decimales e hubiera inferido el tipo double o si texto el String el compilador es lo suficientemente listo para saber eso.```
+   |  end of statement expected but 'val' found                                                                                              3. Se infieren a Int porque no hay decimales si hubiera decimales e hubiera inferido el tipo double o si texto el String el compilador es lo suficientemente listo para saber eso.
+
+
+```
 
 
 
